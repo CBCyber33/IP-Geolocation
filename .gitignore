@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Generated/local data
+*.db
+*.sqlite
+*.sqlite3
+*.csv
+*.html
+IP Geolocation.zip
+badipsexperiment.txt
