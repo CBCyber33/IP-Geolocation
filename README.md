@@ -1,7 +1,17 @@
 # IP Geolocation
 
-A collection of Python scripts for loading IP addresses into SQLite, retrieving
-geolocation data, exporting successful lookups, and creating Folium maps.
+The IP Geolocation Analysis System is a Python application that processes IP addresses, prevents duplicate records, and retrieves geographic information using a geolocation API. It stores the results in SQLite and provides interactive dashboards, geographic analysis, CSV reports, and map visualizations.
+
+## Features
+
+- SQLite database storage
+- Duplicate IP address prevention
+- Automated IP geolocation lookup
+- Interactive statistics dashboard
+- Top countries analysis
+- IP address search
+- CSV report export
+- Interactive map with marker clusters and heatmap
 
 ## Setup
 
@@ -19,8 +29,18 @@ pip install -r requirements.txt
 4. Run `python ip_geolocation_app.py` for the interactive dashboard.
 5. Optionally run `python export_to_csv.py` or `python create_ip_map.py`.
 
+
+## Project Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Top Countries
+![Top Countries](screenshots/top_countries.png)
+
+### Interactive Map
+![Interactive Map](screenshots/ip_   
+
 The scripts generate local SQLite, CSV, and HTML files. These generated files
 are excluded from Git so IP addresses and geolocation data are not committed.
-*** Add File: C:\Users\ririb\Desktop\IP Geolocation\requirements.txt
-folium
-requests
+
