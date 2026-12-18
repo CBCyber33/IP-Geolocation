@@ -23,11 +23,17 @@ pip install -r requirements.txt
 
 ## Usage
 
-1. Put a whitespace-separated list of IP addresses in `badipsexperiment.txt`.
-2. Run `python ip_database.py` to create `ip_addresses.db`.
-3. Run `python geolocate_database.py` to geolocate pending addresses.
-4. Run `python ip_geolocation_app.py` for the interactive dashboard.
-5. Optionally run `python export_to_csv.py` or `python create_ip_map.py`.
+This project allows users to analyze IP addresses using
+Python, SQLite, and a geolocation API.
+
+### Running the Application
+
+1. Prepare a text file containing IP addresses.
+2. Run `ip_database.py` to create the SQLite database.
+3. Run `geolocate_database.py` to retrieve geographic data.
+4. Run `ip_geolocation_app.py` to access the interactive dashboard.
+5. Use the menu to view statistics, search IP addresses,
+   export reports, and generate interactive maps.
 
 
 ## Project Screenshots
@@ -53,6 +59,6 @@ clusters and heatmap layers.
 
 ![Interactive Geolocation Map](screenshots/ip_map.png)
 
-The scripts generate local SQLite, CSV, and HTML files. These generated files
-are excluded from Git so IP addresses and geolocation data are not committed.
+## Data Privacy
 
+The application generates local SQLite databases, CSV reports, and HTML maps. These files are excluded from Git to prevent collected IP addresses and geolocation data from being uploaded to the repository.
