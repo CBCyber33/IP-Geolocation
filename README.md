@@ -40,8 +40,8 @@ Python, SQLite, and a geolocation API.
 
 ### Running the Application
 
-1. Prepare a text file containing IP addresses.
-2. Run `ip_database.py` to create the SQLite database.
+1. Create a text file containing the IP addresses you want to analyze.
+2. Run `python ip_database.py` and enter the filename when prompted.
 3. Run `geolocate_database.py` to retrieve geographic data.
 4. Run `ip_geolocation_app.py` to access the interactive dashboard.
 5. Use the menu to view statistics, search IP addresses,

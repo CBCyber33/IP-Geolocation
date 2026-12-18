@@ -1,7 +1,15 @@
 import sqlite3
+from pathlib import Path
 
-INPUT_FILE = "badipsexperiment.txt"
 DB = "ip_addresses.db"
+
+# Ask the user for their IP address file
+INPUT_FILE = input("Enter your IP address filename: ").strip()
+
+# Check whether the file exists
+if not Path(INPUT_FILE).is_file():
+    print("File not found. Please check the filename.")
+    raise SystemExit
 
 # Fields to add if missing
 EXTRA_COLUMNS = {
