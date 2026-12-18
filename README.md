@@ -32,14 +32,26 @@ pip install -r requirements.txt
 
 ## Project Screenshots
 
-### Dashboard
-![Dashboard](screenshots/dashboard.png)
+### 1. Dashboard Overview
 
-### Top Countries
-![Top Countries](screenshots/top_countries.png)
+Displays the total IP addresses, successful lookups,
+failed lookups, and overall success rate.
 
-### Interactive Map
-![Interactive Map](screenshots/ip_   
+![Dashboard Overview](screenshots/dashboard.png)
+
+### 2. Top Countries Analysis
+
+Displays the countries most frequently associated
+with the collected IP addresses.
+
+![Top Countries Analysis](screenshots/top_countries.png)
+
+### 3. Interactive Geolocation Map
+
+Visualizes geographic distribution using marker
+clusters and heatmap layers.
+
+![Interactive Geolocation Map](screenshots/ip_map.png)
 
 The scripts generate local SQLite, CSV, and HTML files. These generated files
 are excluded from Git so IP addresses and geolocation data are not committed.
