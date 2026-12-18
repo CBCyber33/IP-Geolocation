@@ -62,3 +62,9 @@ clusters and heatmap layers.
 ## Data Privacy
 
 The application generates local SQLite databases, CSV reports, and HTML maps. These files are excluded from Git to prevent collected IP addresses and geolocation data from being uploaded to the repository.
+
+## Project Limitations
+
+- IP geolocation results are approximate and may not reflect a device's actual location.
+- VPNs and proxy servers can affect geographic accuracy.
+- Geolocation lookups require an internet connection and depend on third-party API availability.
