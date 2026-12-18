@@ -13,6 +13,18 @@ The IP Geolocation Analysis System is a Python application that processes IP add
 - CSV report export
 - Interactive map with marker clusters and heatmap
 
+## Technologies Used
+
+| Technology | Purpose |
+|------------|---------|
+| Python | Main programming language used to develop the application |
+| SQLite | Stores and manages IP address and geolocation data |
+| Requests | Communicates with the geolocation API |
+| IP-API | Retrieves geographic and network information |
+| Folium | Creates interactive maps with marker clusters and heatmaps |
+| CSV | Exports geolocation results into reports |
+| Git & GitHub | Tracks code changes and hosts the project repository |
+
 ## Setup
 
 ```powershell
